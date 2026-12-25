@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "book": "brewing",
+  "title": "Brewing",
+  "publishedAt": "2026-12-25T08:39:35.440Z",
+  "chapters": [
+    {
+      "slug": "leaves",
+      "title": "Leaves",
+      "source": "Brewing/leaves.md"
+    },
+    {
+      "slug": "water",
+      "title": "Water",
+      "source": "Brewing/water.md"
+    }
+  ],
+  "files": [
+    "docs/brewing/assets/style.css",
+    "docs/brewing/forkleaf-book.json",
+    "docs/brewing/index.html",
+    "docs/brewing/leaves.html",
+    "docs/brewing/water.html"
+  ]
+}
